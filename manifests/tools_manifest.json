@@ -1,5 +1,5 @@
 {
-  "manifest_version": 6,
+  "manifest_version": 7,
   "tools": [
     {
       "tool_id": "jackify-engine",
@@ -64,7 +64,7 @@
       "can_launch": true,
       "nexus_mod_id": 1660,
       "nexus_game_domain": "site",
-      "nexus_file_filter": null,
+      "nexus_file_filter": "linux",
       "hidden": false
     },
     {
